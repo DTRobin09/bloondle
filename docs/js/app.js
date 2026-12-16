@@ -137,7 +137,7 @@ const TEXT = {
   year: (u) => String(u.year),
   path: (u) => u.path,
   upgrades: (u) => String(u.tier),
-  cost: (u) => money(u.cost),
+  cost: (u) => money(u.total),
   range: (u) => (u.range === null ? "Whole map" : String(u.range)),
   pops: (u) => u.pops.join(", ") || "None of these",
 };
@@ -311,7 +311,7 @@ function showWin(celebrate) {
   $("prompt").hidden = true;
   $("win-icon").replaceChildren(portrait(answer));
   $("win-name").textContent = answer.name;
-  $("win-tower").textContent = `${answer.tower} ${answer.code}, ${money(answer.cost)}`;
+  $("win-tower").textContent = `${answer.tower} ${answer.code}, ${money(answer.total)} in total`;
   $("win-count").textContent = guesses.length === 1 ? "First try!" : `Found in ${guesses.length} guesses`;
   $("win").hidden = false;
   drawStreak();

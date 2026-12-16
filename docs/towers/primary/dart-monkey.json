@@ -2,6 +2,7 @@
   "name": "Dart Monkey",
   "placement": ["Land"],
   "year": 2018,
+  "cost": 240,
   "upgrades": [
     [
       { "name": "Sharp Shots", "cost": 170, "range": 32, "pops": ["Black", "White"] },

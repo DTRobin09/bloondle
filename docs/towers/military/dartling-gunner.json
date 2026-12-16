@@ -2,6 +2,7 @@
   "name": "Dartling Gunner",
   "placement": ["Land"],
   "year": 2020,
+  "cost": 1020,
   "upgrades": [
     [
       { "name": "Focused Firing", "cost": 360, "range": null, "pops": ["Black", "White"] },

@@ -2,6 +2,7 @@
   "name": "Mortar Monkey",
   "placement": ["Land"],
   "year": 2018,
+  "cost": 720,
   "upgrades": [
     [
       { "name": "Bigger Blast", "cost": 360, "range": null, "pops": ["White", "Lead", "Frozen"] },

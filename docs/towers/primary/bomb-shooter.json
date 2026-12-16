@@ -2,6 +2,7 @@
   "name": "Bomb Shooter",
   "placement": ["Land"],
   "year": 2018,
+  "cost": 450,
   "upgrades": [
     [
       { "name": "Bigger Bombs", "cost": 300, "range": 40, "pops": ["White", "Lead", "Frozen"] },

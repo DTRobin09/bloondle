@@ -2,6 +2,7 @@
   "name": "Skywarden",
   "placement": ["Land"],
   "year": 2026,
+  "cost": 245,
   "upgrades": [
     [
       { "name": "Aerial Attunement", "cost": 170, "range": 58, "pops": ["Black", "White"] },

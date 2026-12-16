@@ -31,6 +31,9 @@ by themselves. The Engineer's sentry called "Sentry Paragon" is left out, becaus
 
 ## Choices made for the game
 
+- **Total cost:** the tower plus every upgrade on its path up to the guessed one. A paragon needs three towers,
+  one with each path finished, so its total is three towers, all fifteen upgrades and the paragon itself.
+  Discounts and sacrifices for a higher degree are not counted.
 - **Whole-map range:** Sniper Monkey, Dartling Gunner and Mortar Monkey can hit anywhere. Monkey Ace
   and Heli Pilot count too, because they fly across the map, although the data gives them a number.
 - **What counts as popping:** the tower's own attacks, its helpers (sentries, beasts, planes) and

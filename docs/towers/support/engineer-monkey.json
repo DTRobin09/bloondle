@@ -2,6 +2,7 @@
   "name": "Engineer Monkey",
   "placement": ["Land"],
   "year": 2019,
+  "cost": 420,
   "upgrades": [
     [
       { "name": "Sentry Gun", "cost": 600, "range": 40, "pops": ["Black", "White"] },

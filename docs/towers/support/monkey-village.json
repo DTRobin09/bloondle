@@ -2,6 +2,7 @@
   "name": "Monkey Village",
   "placement": ["Land"],
   "year": 2018,
+  "cost": 1440,
   "upgrades": [
     [
       { "name": "Bigger Radius", "cost": 480, "range": 48, "pops": [] },

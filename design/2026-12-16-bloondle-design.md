@@ -13,7 +13,7 @@ Robin and friends who know the game. (Changed: it started as a game about towers
   seconds, then the next round starts by itself; a button starts one at any time. It has its own
   stats and does not touch the Classic streak. (Added.)
 - A start menu like Loldle's, with Classic and Unlimited. (Added.)
-- Clue columns, in this order: Tower, Type, Placement, Release year, Path, Upgrades, Tower cost,
+- Clue columns, in this order: Tower, Type, Placement, Release year, Path, Upgrades, Total cost,
   Range, Can pop. (Changed: the tower, then the upgrade, then what it does.)
 - Wrong numbers say whether the answer is higher or lower. Multi-value columns can be partly right.
 - A page in the style of BTD6 itself: angular flat-shaded towers on cards in the colour of their
@@ -34,7 +34,9 @@ cannot list a folder, so `index.json` names the files; `dev.py` keeps it up to d
 shared file.)
 
 **Rules**
-- Tower cost is the Impoppable price of the guessed upgrade alone, not of the tower or the path. (Changed.)
+- Total cost is the Impoppable price of the tower and every upgrade on the path up to the guessed one.
+  A paragon counts the three finished towers it is made from. (Changed twice: first the total, then the
+  latest upgrade alone, now the total again.)
 - Upgrades is how far along its path the upgrade is, from 1 to 5. (Changed.) A paragon is 6. (Added.)
 - Path is Top, Middle or Bottom, or Paragon for the 14 paragons. Seven pairs of upgrades share every other clue, for example Barbed
   Darts and Twin Guns. With the path, a wrong guess is never right in every column. (Added.)

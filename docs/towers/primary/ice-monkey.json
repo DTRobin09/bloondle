@@ -2,6 +2,7 @@
   "name": "Ice Monkey",
   "placement": ["Land", "Water"],
   "year": 2018,
+  "cost": 480,
   "upgrades": [
     [
       { "name": "Permafrost", "cost": 180, "range": 20, "pops": ["Black"] },

@@ -2,6 +2,7 @@
   "name": "Sniper Monkey",
   "placement": ["Land"],
   "year": 2018,
+  "cost": 420,
   "upgrades": [
     [
       { "name": "Full Metal Jacket", "cost": 420, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] },

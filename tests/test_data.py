@@ -50,6 +50,17 @@ class TowerData(unittest.TestCase):
                 self.assertEqual(u["cost"] % 5, 0)
         self.assertEqual(self.by_id["spike-factory-005"]["cost"], 36000)  # 30000 on Medium
 
+    def test_every_tower_has_its_own_impoppable_price(self):
+        self.assertEqual({t["name"]: t["cost"] for t in self.towers}, {
+            "Dart Monkey": 240, "Boomerang Monkey": 380, "Bomb Shooter": 450, "Tack Shooter": 310,
+            "Ice Monkey": 480, "Glue Gunner": 270, "Desperado": 360, "Sniper Monkey": 420, "Monkey Sub": 390,
+            "Monkey Buccaneer": 480, "Monkey Ace": 960, "Heli Pilot": 1800, "Mortar Monkey": 720,
+            "Dartling Gunner": 1020, "Wizard Monkey": 300, "Super Monkey": 3000, "Ninja Monkey": 480,
+            "Alchemist": 660, "Druid": 480, "Mermonkey": 360, "Skywarden": 245, "Banana Farm": 1500,
+            "Spike Factory": 1200, "Monkey Village": 1440, "Engineer Monkey": 420, "Beast Handler": 300,
+            "Bloonscrapper": 1020,
+        })
+
     def test_each_upgrade_has_its_own_range_and_pops(self):
         def about(upgrade):
             return self.by_id[upgrade]["range"], self.by_id[upgrade]["pops"]
@@ -80,7 +91,7 @@ class TowerData(unittest.TestCase):
     def test_values_are_allowed(self):
         for t in self.towers:
             with self.subTest(t["id"]):
-                self.assertEqual(set(t) - {"paragon"}, {"id", "name", "category", "placement", "year", "upgrades"})
+                self.assertEqual(set(t) - {"paragon"}, {"id", "name", "category", "placement", "year", "cost", "upgrades"})
                 self.assertGreaterEqual(t["year"], 2018)
                 self.assertTrue(t["placement"])
                 self.assertEqual(t["placement"], [p for p in ["Land", "Water"] if p in t["placement"]])

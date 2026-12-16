@@ -2,6 +2,7 @@
   "name": "Beast Handler",
   "placement": ["Land"],
   "year": 2023,
+  "cost": 300,
   "upgrades": [
     [
       { "name": "Piranha", "cost": 190, "range": 60, "pops": ["Black", "White", "Frozen"] },

@@ -2,6 +2,7 @@
   "name": "Desperado",
   "placement": ["Land"],
   "year": 2025,
+  "cost": 360,
   "upgrades": [
     [
       { "name": "Quickdraw", "cost": 240, "range": 60, "pops": ["Black", "White"] },

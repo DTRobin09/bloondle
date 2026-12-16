@@ -202,8 +202,8 @@ header { display: flex; flex-direction: column; align-items: center; }
 }
 .tile > span { position: relative; padding-top: .12em; }
 .tile > .figure { font-size: 1.35rem; }
-.tile.cost > .figure { font-size: calc(var(--tile) * .18); } /* up to $960,000 */
-.tile.cost > .figure.long { font-size: calc(var(--tile) * .145); } /* $1,080,000 */
+.tile.cost > .figure { font-size: calc(var(--tile) * .18); } /* up to $999,999 */
+.tile.cost > .figure.long { font-size: calc(var(--tile) * .145); } /* a million or more */
 .tile.hit { background: linear-gradient(#56b82c, var(--hit)); }
 .tile.partial { background: linear-gradient(#ec9a1f, var(--partial)); }
 .tile.miss { background: linear-gradient(#dc4433, var(--miss)); }

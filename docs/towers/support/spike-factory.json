@@ -2,6 +2,7 @@
   "name": "Spike Factory",
   "placement": ["Land"],
   "year": 2018,
+  "cost": 1200,
   "upgrades": [
     [
       { "name": "Bigger Stacks", "cost": 960, "range": 34, "pops": ["Black", "White", "Camo"] },

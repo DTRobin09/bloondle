@@ -2,6 +2,7 @@
   "name": "Mermonkey",
   "placement": ["Land", "Water"],
   "year": 2024,
+  "cost": 360,
   "upgrades": [
     [
       { "name": "Trident Efficiency", "cost": 180, "range": 28, "pops": ["Black", "White", "Frozen"] },

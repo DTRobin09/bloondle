@@ -2,6 +2,7 @@
   "name": "Druid",
   "placement": ["Land"],
   "year": 2018,
+  "cost": 480,
   "upgrades": [
     [
       { "name": "Hard Thorns", "cost": 420, "range": 35, "pops": ["Black", "White", "Lead", "Frozen"] },

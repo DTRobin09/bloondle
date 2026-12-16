@@ -2,6 +2,7 @@
   "name": "Banana Farm",
   "placement": ["Land"],
   "year": 2018,
+  "cost": 1500,
   "upgrades": [
     [
       { "name": "Increased Production", "cost": 600, "range": 40, "pops": [] },

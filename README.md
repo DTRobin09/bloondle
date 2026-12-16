@@ -90,6 +90,7 @@ docs/towers/
 | `name` | Name of the tower |
 | `placement` | `Land`, `Water` or both |
 | `year` | Year it was added to BTD6 |
+| `cost` | Impoppable price of the tower without upgrades |
 | `upgrades` | Top, middle and bottom path, with five upgrades each |
 | `paragon` | The paragon, only for towers that have one |
 
@@ -98,7 +99,7 @@ Each upgrade has these fields, and so does a paragon:
 | Field | Meaning |
 |---|---|
 | `name` | The name players type |
-| `cost` | Impoppable price of this upgrade alone |
+| `cost` | Impoppable price of this upgrade alone. The game adds up the total itself |
 | `range` | Range of the tower with this upgrade, or `null` for the whole map |
 | `pops` | Special bloons the tower pops with this upgrade: `Black`, `White`, `Lead`, `Frozen`, `Camo` |
 

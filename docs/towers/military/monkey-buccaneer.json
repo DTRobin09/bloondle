@@ -2,6 +2,7 @@
   "name": "Monkey Buccaneer",
   "placement": ["Water"],
   "year": 2018,
+  "cost": 480,
   "upgrades": [
     [
       { "name": "Faster Shooting", "cost": 330, "range": 60, "pops": ["Black", "White"] },

@@ -2,6 +2,7 @@
   "name": "Boomerang Monkey",
   "placement": ["Land"],
   "year": 2018,
+  "cost": 380,
   "upgrades": [
     [
       { "name": "Improved Rangs", "cost": 240, "range": 43, "pops": ["Black", "White"] },

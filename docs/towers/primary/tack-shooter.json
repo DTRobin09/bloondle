@@ -2,6 +2,7 @@
   "name": "Tack Shooter",
   "placement": ["Land"],
   "year": 2018,
+  "cost": 310,
   "upgrades": [
     [
       { "name": "Faster Shooting", "cost": 180, "range": 23, "pops": ["Black", "White"] },

@@ -11,7 +11,7 @@ export const COLUMNS = [
   // can never be right in every column.
   { id: "path", label: "Path", kind: "word", value: (u) => u.path },
   { id: "upgrades", label: "Upgrades", kind: "number", value: (u) => u.tier },
-  { id: "cost", label: "Tower cost", kind: "number", value: (u) => u.cost },
+  { id: "cost", label: "Total cost", kind: "number", value: (u) => u.total },
   // What it does. A range of null means the whole map, which is higher than any number.
   { id: "range", label: "Range", kind: "number", value: (u) => u.range ?? Infinity },
   { id: "pops", label: "Can pop", kind: "list", value: (u) => u.pops },

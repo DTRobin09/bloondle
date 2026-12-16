@@ -88,7 +88,7 @@ export function pageTests(test, equal, data) {
     equal(upgrade(saved(CLASSIC).game.guesses[0]).name, highlighted);
   });
 
-  pageTest("a guess shows its name, its tower as right or wrong, and the price of that upgrade alone", async () => {
+  pageTest("a guess shows its name, its tower as right or wrong, and the total paid for it", async () => {
     const page = await openPage("#unlimited");
     const { answerId } = saved(UNLIMITED).round;
     page.guess("perma spikes");
@@ -98,7 +98,7 @@ export function pageTests(test, equal, data) {
     equal(tiles[0].querySelector(".caption").textContent, "Perma-Spike");
     equal(tiles[0].classList.contains("hit"), upgrade(answerId).towerId === "spike-factory");
     equal(tiles[0].classList.contains("miss"), upgrade(answerId).towerId !== "spike-factory");
-    equal([4, 5, 6].map((i) => tiles[i].querySelector("span:not(.mark)").textContent), ["Bottom", "5", "$36,000"]);
+    equal([4, 5, 6].map((i) => tiles[i].querySelector("span:not(.mark)").textContent), ["Bottom", "5", "$43,740"]);
   });
 
   pageTest("the page talks about towers; upgrades are only what a tower has", async () => {

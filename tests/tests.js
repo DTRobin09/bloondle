@@ -24,7 +24,7 @@ const clue = (guess, answer, column) => {
 };
 const base = {
   tower: "Dart Monkey", category: "Primary", placement: ["Land"], year: 2018,
-  path: "Bottom", tier: 3, cost: 690, range: 60, pops: ["Black", "White"],
+  path: "Bottom", tier: 3, total: 690, range: 60, pops: ["Black", "White"],
 };
 function fakeStorage(initial = {}) {
   const items = { ...initial };
@@ -43,7 +43,7 @@ test("every upgrade is its own entry, with the facts of its tower", () => {
   equal(data.upgrades.find((u) => u.id === "spike-factory-005"), {
     id: "spike-factory-005", towerId: "spike-factory", tower: "Spike Factory", category: "Support",
     placement: ["Land"], year: 2018, path: "Bottom", tier: 5, code: "0-0-5",
-    name: "Perma-Spike", cost: 36000, range: 42, pops: ["Black", "White", "Camo"],
+    total: 43740, name: "Perma-Spike", cost: 36000, range: 42, pops: ["Black", "White", "Camo"],
   });
 });
 
@@ -51,9 +51,20 @@ test("a paragon is the sixth upgrade of its tower, on a path of its own", () => 
   equal(data.upgrades.find((u) => u.id === "dart-monkey-paragon"), {
     id: "dart-monkey-paragon", towerId: "dart-monkey", tower: "Dart Monkey", category: "Primary",
     placement: ["Land"], year: 2018, path: "Paragon", tier: 6, code: "Paragon",
-    name: "Apex Plasma Master", cost: 180000, range: 85, pops: ["Black", "White", "Lead", "Frozen", "Camo"],
+    total: 294505, name: "Apex Plasma Master", cost: 180000, range: 85, pops: ["Black", "White", "Lead", "Frozen", "Camo"],
   });
   equal(data.upgrades.filter((u) => u.towerId === "desperado").length, 15); // has none
+});
+
+test("the total is the tower and its path up to there, so it grows with every upgrade", () => {
+  const total = (id) => data.upgrades.find((u) => u.id === id).total;
+  equal(["spike-factory-001", "spike-factory-002", "spike-factory-003", "spike-factory-004", "spike-factory-005"].map(total),
+    [1200 + 180, 1200 + 180 + 480, 1200 + 180 + 480 + 1560, 1200 + 180 + 480 + 1560 + 4320, 43740]);
+});
+test("a paragon's total counts the three full towers it is made from", () => {
+  const { cost, upgrades, paragon } = data.towers.find((t) => t.id === "dart-monkey");
+  const paths = upgrades.flat().reduce((sum, u) => sum + u.cost, 0);
+  equal(data.upgrades.find((u) => u.id === "dart-monkey-paragon").total, 3 * cost + paths + paragon.cost);
 });
 
 // Daily upgrade
@@ -83,7 +94,7 @@ test("the first puzzle is number 1", () => {
 
 // Clues
 test("the columns go from the tower to the upgrade to what it does", () => {
-  equal(COLUMNS.map((c) => c.label), ["Tower", "Type", "Placement", "Release year", "Path", "Upgrades", "Tower cost", "Range", "Can pop"]);
+  equal(COLUMNS.map((c) => c.label), ["Tower", "Type", "Placement", "Release year", "Path", "Upgrades", "Total cost", "Range", "Can pop"]);
 });
 test("the right guess is right in every column", () => {
   for (const u of data.upgrades) equal(compare(u, u).every((c) => c.result === "hit" && !c.arrow), true);
@@ -93,7 +104,7 @@ test("a wrong guess is never right in every column", () => {
   equal(new Set(clues).size, ids.length);
 });
 test("the tower and the path are right or wrong, without an arrow", () => {
-  equal(clue(base, { ...base, cost: 5 }, "tower"), "hit");
+  equal(clue(base, { ...base, total: 5 }, "tower"), "hit");
   equal(clue(base, { ...base, tower: "Druid" }, "tower"), "miss");
   equal(clue(base, { ...base, path: "Top" }, "path"), "miss");
 });
@@ -101,8 +112,8 @@ test("a wrong category is a miss without an arrow", () => {
   equal(clue(base, { ...base, category: "Magic" }, "category"), "miss");
 });
 test("numbers point towards the answer", () => {
-  equal(clue(base, { ...base, cost: 2460 }, "cost"), "miss up");
-  equal(clue(base, { ...base, cost: 200 }, "cost"), "miss down");
+  equal(clue(base, { ...base, total: 2460 }, "cost"), "miss up");
+  equal(clue(base, { ...base, total: 200 }, "cost"), "miss down");
   equal(clue(base, { ...base, year: 2020 }, "year"), "miss up");
 });
 test("upgrades count from one to five, and a paragon is six", () => {
@@ -170,7 +181,7 @@ test("search shows nothing for empty or odd text", () => {
 
 // Sharing
 test("share text shows the result without naming anything", () => {
-  const answer = { ...base, path: "Top", cost: 450, pops: ["White", "Lead"], range: 40 };
+  const answer = { ...base, path: "Top", total: 450, pops: ["White", "Lead"], range: 40 };
   const rows = [compare(base, answer), compare(answer, answer)];
   equal(
     shareText({ number: 4, rows, url: "https://example.com/" }),

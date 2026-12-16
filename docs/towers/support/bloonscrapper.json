@@ -2,6 +2,7 @@
   "name": "Bloonscrapper",
   "placement": ["Land"],
   "year": 2026,
+  "cost": 1020,
   "upgrades": [
     [
       { "name": "Suckier", "cost": 420, "range": 36, "pops": ["Black", "White"] },

@@ -2,6 +2,7 @@
   "name": "Monkey Ace",
   "placement": ["Land"],
   "year": 2018,
+  "cost": 960,
   "upgrades": [
     [
       { "name": "Rapid Fire", "cost": 540, "range": null, "pops": ["Black", "White"] },
