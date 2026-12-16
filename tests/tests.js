@@ -1,6 +1,6 @@
 import { dateKey, pickUpgrade, puzzleNumber } from "../docs/js/daily.js";
-import { COLUMNS, compare, search, shareText } from "../docs/js/game.js";
-import { currentStreak, emptyStats, load, loadUnlimited, recordUnlimitedWin, recordWin, save, saveUnlimited } from "../docs/js/storage.js";
+import { COLUMNS, columnsFor, compare, search, shareText } from "../docs/js/game.js";
+import { currentStreak, emptyStats, load, loadHard, loadUnlimited, recordUnlimitedWin, recordWin, save, saveHard, saveUnlimited } from "../docs/js/storage.js";
 import { loadTowers } from "../docs/js/towers.js";
 import { newRound } from "../docs/js/unlimited.js";
 import { bloonIcon, towerIcon } from "../docs/js/icons.js";
@@ -138,6 +138,12 @@ test("two upgrades that pop nothing match", () => {
   equal(clue({ ...base, pops: [] }, base, "pops"), "miss");
 });
 
+test("hard mode leaves out the path and the upgrades", () => {
+  equal(columnsFor(false), COLUMNS);
+  equal(columnsFor(true).map((c) => c.id), ["tower", "category", "placement", "year", "cost", "range", "pops"]);
+  equal(compare(base, base, columnsFor(true)).map((c) => c.id), columnsFor(true).map((c) => c.id));
+});
+
 // Search
 const found = (text, used = []) => search(data.upgrades, text, used).map((u) => u.name);
 test("an upgrade is found the way people type it", () => {
@@ -170,6 +176,13 @@ test("a paragon is found by its name or its tower", () => {
   equal(found("spider monkey"), ["S.P.I.D.E.R. Monkey"]);
   equal(found("paragon").length, 14);
 });
+test("in hard mode the list gives no path away: sorted by name, and codes find nothing", () => {
+  const hard = (text) => search(data.upgrades, text, [], true).map((u) => u.name);
+  equal(hard("spike factory"), [...found("spike factory")].sort((a, b) => a.localeCompare(b)));
+  equal(hard("spike factory 0-0-5"), []);
+  equal(hard("perma spikes"), ["Perma-Spike"]);
+  equal(hard("dart paragon"), ["Apex Plasma Master"]);
+});
 test("a shared name shows both towers", () => {
   equal(search(data.upgrades, "faster reload", []).map((u) => u.tower), ["Bomb Shooter", "Mortar Monkey"]);
   equal(search(data.upgrades, "faster reload mortar", []).map((u) => u.tower), ["Mortar Monkey"]);
@@ -187,6 +200,20 @@ test("share text shows the result without naming anything", () => {
     shareText({ number: 4, rows, url: "https://example.com/" }),
     "Bloondle #4\nI found today's tower in 2 guesses!\n\n🟩🟩🟩🟩🟥🟩🟥🟥🟧\n🟩🟩🟩🟩🟩🟩🟩🟩🟩\n\nhttps://example.com/",
   );
+});
+test("share text mentions hard mode", () => {
+  const rows = [compare(base, base, columnsFor(true))];
+  equal(shareText({ number: 1, rows, url: "", hard: true }), "Bloondle #1\nI found today's tower in 1 guess in hard mode!\n\n🟩🟩🟩🟩🟩🟩🟩");
+});
+test("hard mode is remembered, and off when nothing usable is saved", () => {
+  const storage = fakeStorage();
+  equal(loadHard(storage), false);
+  saveHard(storage, true);
+  equal(loadHard(storage), true);
+  saveHard(storage, false);
+  equal(loadHard(storage), false);
+  equal(loadHard(fakeStorage({ "bloondle:hard:v1": "{oops" })), false);
+  equal(loadHard(null), false);
 });
 test("share text leaves out a missing link and counts one guess", () => {
   const rows = [compare(base, base)];

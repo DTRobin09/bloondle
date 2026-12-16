@@ -40,6 +40,8 @@ shared file.)
 - Upgrades is how far along its path the upgrade is, from 1 to 5. (Changed.) A paragon is 6. (Added.)
 - Path is Top, Middle or Bottom, or Paragon for the 14 paragons. Seven pairs of upgrades share every other clue, for example Barbed
   Darts and Twin Guns. With the path, a wrong guess is never right in every column. (Added.)
+- Hard mode hides Path, Upgrades, the codes and the paragon colours, and sorts a tower's list by name. It
+  can be switched at any time, but a result is shared as hard only if the whole game was. (Added.)
 - Range and Can pop are for the tower with that upgrade and the ones before it on the same path.
   (Changed from the tower before upgrades.)
 - "Can pop" covers Black, White, Lead, Frozen and Camo. Purple is left out on request, and Zebra

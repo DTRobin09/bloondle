@@ -5,6 +5,7 @@ import { dateKey } from "./daily.js";
 
 const CLASSIC = "bloondle:v1";
 const UNLIMITED = "bloondle:unlimited:v1";
+const HARD = "bloondle:hard:v1";
 
 export const emptyStats = () => ({ wins: 0, streak: 0, best: 0, lastWin: null, guessCounts: {} });
 
@@ -36,15 +37,30 @@ function write(storage, name, value) {
 
 const addWin = (guessCounts, guesses) => ({ ...guessCounts, [guesses]: (guessCounts[guesses] ?? 0) + 1 });
 
+// ---------- Hard mode ----------
+
+/** Whether the player has hard mode on. It counts for both games. */
+export const loadHard = (storage) => read(storage, HARD) === true;
+
+export const saveHard = (storage, hard) => write(storage, HARD, hard);
+
 // ---------- Classic ----------
 
-/** Saved progress for this day's upgrade. Anything missing or damaged starts fresh. */
+/**
+ * Saved progress for this day's upgrade. Anything missing or damaged starts fresh.
+ * game.hard says whether the whole game has been played in hard mode.
+ */
 export function load(storage, { key, answerId, validIds }) {
   const saved = read(storage, CLASSIC);
   const game = saved?.game;
   const sameGame = isObject(game) && game.key === key && game.answerId === answerId && Array.isArray(game.guesses);
   return {
-    game: { key, answerId, guesses: sameGame ? game.guesses.filter((id) => validIds.includes(id)) : [] },
+    game: {
+      key,
+      answerId,
+      guesses: sameGame ? game.guesses.filter((id) => validIds.includes(id)) : [],
+      hard: sameGame && game.hard === true,
+    },
     stats: validStats(saved?.stats) ? saved.stats : emptyStats(),
   };
 }

@@ -110,6 +110,84 @@ export function pageTests(test, equal, data) {
     equal(/new tower/i.test(page.$("new-round").textContent), true);
   });
 
+  const listed = (page) => [...page.$("options").querySelectorAll(".option-name, .option-tower")].map((line) => line.textContent).join(" | ");
+  const heads = (page) => [...page.frame.contentDocument.querySelectorAll("#board .head")].map((head) => head.textContent);
+
+  pageTest("hard mode hides the path, the upgrades and the codes, and is remembered", async () => {
+    let page = await openPage("#unlimited");
+    page.type("perma spike");
+    equal(listed(page), "Perma-Spike | Spike Factory 0-0-5");
+    page.submit();
+    equal([page.$("hard-mode").getAttribute("aria-checked"), heads(page).length], ["false", 9]);
+    page.$("hard-mode").click();
+    equal(page.$("hard-mode").getAttribute("aria-checked"), "true");
+    equal(heads(page), ["Tower", "Type", "Placement", "Release year", "Total cost", "Range", "Can pop"]); // at once, for old guesses too
+    equal(page.$("board").querySelector(".row:not(.heads)").children.length, 7);
+    page.type("super mines");
+    equal(listed(page), "Super Mines | Spike Factory");
+    page = await openPage("#classic");
+    equal(page.$("hard-mode").getAttribute("aria-checked"), "true");
+    page.$("hard-mode").click();
+    page.type("super mines");
+    equal(listed(page), "Super Mines | Spike Factory 5-0-0");
+  });
+
+  pageTest("hard mode does not show that a guess is a paragon", async () => {
+    const page = await openPage("#unlimited");
+    page.$("hard-mode").click();
+    page.type("apex plasma");
+    equal(listed(page), "Apex Plasma Master | Dart Monkey");
+    page.submit();
+    equal(page.frame.contentDocument.querySelectorAll("#game .paragon").length, 0);
+    page.$("hard-mode").click();
+    equal(page.frame.contentDocument.querySelectorAll("#game .caption.paragon").length, 1);
+  });
+
+  pageTest("in hard mode, another tower with the same clues is clearly not the answer", async () => {
+    localStorage.setItem("bloondle:hard:v1", "true");
+    localStorage.setItem(UNLIMITED, JSON.stringify({ round: { answerId: "monkey-sub-010", guesses: [] }, guessCounts: {} }));
+    const page = await openPage("#unlimited");
+    page.guess("twin guns");
+    equal(page.$("board").querySelectorAll(".tile:not(.hit)").length, 0);
+    equal(page.$("status").textContent, "Twin Guns: all 7 clues right, but it's another tower!");
+    equal(page.shown("guess-form"), true);
+    page.guess("barbed darts");
+    await until(() => page.shown("win"), "the win");
+  });
+
+  pageTest("a game counts as hard only if it was hard from start to end", async () => {
+    const [first, second] = wrongNames(await dailyAnswer());
+    const page = await openPage("#classic");
+    page.$("hard-mode").click();
+    page.guess(first);
+    equal(saved(CLASSIC).game.hard, true);
+    page.$("hard-mode").click(); // a look at the other columns
+    page.$("hard-mode").click();
+    page.guess(second);
+    equal(saved(CLASSIC).game.hard, false);
+  });
+
+  pageTest("looking at the other columns through Unlimited counts too", async () => {
+    const page = await openPage("#classic");
+    page.$("hard-mode").click();
+    page.guess(wrongNames(await dailyAnswer())[0]);
+    page.window.location.hash = "#unlimited";
+    await until(() => page.frame.contentDocument.body.dataset.mode === "unlimited", "Unlimited");
+    page.$("hard-mode").click();
+    page.window.location.hash = "#classic";
+    await until(() => page.frame.contentDocument.body.dataset.mode === "classic", "Classic");
+    equal(saved(CLASSIC).game.hard, false);
+  });
+
+  pageTest("switching hard mode after a win keeps one countdown", async () => {
+    const page = await openPage("#unlimited");
+    page.guess(nameOf(saved(UNLIMITED).round.answerId));
+    await until(() => page.shown("win"), "the win");
+    const before = page.$("next-round").textContent;
+    page.$("hard-mode").click();
+    equal([page.$("next-round").textContent, page.shown("win"), heads(page).length], [before, true, 7]);
+  });
+
   pageTest("the page never mentions Purple bloons", async () => {
     const page = await openPage("#classic");
     page.guess("perma spike");

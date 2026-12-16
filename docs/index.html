@@ -118,6 +118,10 @@
         </div>
       </section>
 
+      <button type="button" class="hard-mode" id="hard-mode" role="switch" aria-checked="false" title="Hides Path, Upgrades and codes such as 0-0-5">
+        Hard mode <span class="track" aria-hidden="true"></span>
+      </button>
+
       <form id="guess-form" class="guess-form" autocomplete="off">
         <label class="sr-only" for="guess">Tower name</label>
         <input id="guess" type="text" placeholder="Type a tower name..." maxlength="40" spellcheck="false"
@@ -153,6 +157,7 @@
     <dl>
       <dt>Classic</dt><dd>One tower a day, the same for everyone. A new one arrives at midnight.</dd>
       <dt>Unlimited</dt><dd>A random tower each round. The next one starts by itself after a win. Stuck? Press New tower.</dd>
+      <dt>Hard mode</dt><dd>Hides Path, Upgrades and codes such as 0-0-5. A few towers then have all the same clues, so a guess can be all green and still be wrong. Share result mentions it if you played the whole game this way.</dd>
     </dl>
     <ul class="key">
       <li><span class="swatch hit">✓</span> Right</li>

@@ -140,6 +140,15 @@ header { display: flex; flex-direction: column; align-items: center; }
   box-shadow: 0 0 0 2px var(--ink), 0 4px 0 1px rgb(31 18 9 / .55), inset 0 -4px 0 #0a64a6;
 }
 .blue-button svg { width: 22px; fill: currentColor; }
+.hard-mode {
+  display: inline-flex; align-items: center; gap: 10px; margin-top: 18px; padding: 5px 8px 5px 16px; font-weight: 800;
+  border: 3px solid var(--wood); border-radius: 999px; background: var(--wood-dark); box-shadow: 0 0 0 2px var(--wood-dark), 0 4px 0 1px rgb(31 18 9 / .5);
+}
+.hard-mode:hover { background: #7d5430; }
+.hard-mode .track { width: 52px; height: 28px; padding: 3px; border-radius: 999px; background: var(--field); transition: background .15s; }
+.hard-mode .track::before { content: ""; display: block; width: 22px; height: 22px; border-radius: 50%; background: #d9c2a3; transition: transform .15s; }
+.hard-mode[aria-checked="true"] .track { background: var(--miss); }
+.hard-mode[aria-checked="true"] .track::before { background: #fff; transform: translateX(24px); }
 @keyframes pop-in { from { transform: scale(.7); opacity: 0; } }
 
 /* Towers on the card colour of their type. */
@@ -152,7 +161,7 @@ header { display: flex; flex-direction: column; align-items: center; }
 .portrait.paragon { background: radial-gradient(#f3d9ff, #a04be8 55%, #4a148c); border-color: var(--sun); }
 
 /* ---------- Guess box ---------- */
-.guess-form { position: relative; z-index: 5; display: flex; align-items: center; gap: 12px; width: min(100%, 560px); margin-top: 22px; }
+.guess-form { position: relative; z-index: 5; display: flex; align-items: center; gap: 12px; width: min(100%, 560px); margin-top: 16px; }
 .guess-form input {
   flex: 1; min-width: 0; height: 62px; padding: 0 20px;
   font: 600 1.15rem var(--text); color: #fff; caret-color: var(--sun);
@@ -185,8 +194,9 @@ header { display: flex; flex-direction: column; align-items: center; }
   max-width: 100%; margin-top: 16px; padding: 10px 10px 12px; overflow-x: auto; border-radius: 18px; background: var(--wood);
   border: 3px solid var(--wood-light); box-shadow: 0 0 0 2px var(--wood-dark), 0 6px 0 2px rgb(31 18 9 / .5);
 }
-.board { width: max-content; margin: 0 auto; }
-.row { display: grid; grid-template-columns: calc(var(--tile) * 1.4) repeat(8, var(--tile)); gap: var(--gap); margin-top: var(--gap); }
+.board { --clues: 8; width: max-content; margin: 0 auto; }
+.board.hard { --clues: 6; }
+.row { display: grid; grid-template-columns: calc(var(--tile) * 1.4) repeat(var(--clues), var(--tile)); gap: var(--gap); margin-top: var(--gap); }
 .row.heads { margin-top: 0; }
 .head {
   display: flex; align-items: center; justify-content: center; min-height: 40px; padding: 3px; border-radius: 8px; background: var(--wood-dark);

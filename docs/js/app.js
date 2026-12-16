@@ -2,10 +2,12 @@
 // The address picks the view: no hash is the menu, #classic and #unlimited are the games.
 
 import { dateKey, pickUpgrade, puzzleNumber } from "./daily.js";
-import { COLUMNS, compare, search, shareText } from "./game.js";
+import { columnsFor, compare, search, shareText } from "./game.js";
 import { bloonIcon, towerIcon } from "./icons.js";
 import { drawMap, releaseBloon } from "./map.js";
-import { currentStreak, load, loadUnlimited, recordUnlimitedWin, recordWin, save, saveUnlimited } from "./storage.js";
+import {
+  currentStreak, load, loadHard, loadUnlimited, recordUnlimitedWin, recordWin, save, saveHard, saveUnlimited,
+} from "./storage.js";
 import { loadTowers } from "./towers.js";
 import { newRound } from "./unlimited.js";
 
@@ -19,7 +21,8 @@ let data, storage;
 let key, dailyId; // the day and answer of the Classic game on this page
 let classic, unlimited; // saved progress of both modes
 let mode = "menu";
-let play = null; // the open game: { answer, guesses, save(), countWin(n) }
+let play = null; // the open game: { game, answer, guesses, save(), countWin(n) }
+let hard = false; // hard mode: no path, no upgrades and no codes
 
 let matches = []; // upgrades in the suggestion list
 let active = 0; // the highlighted one
@@ -46,6 +49,7 @@ function readSaved() {
   const validIds = data.upgrades.map((u) => u.id);
   classic = load(storage, { key, answerId: dailyId, validIds });
   unlimited = loadUnlimited(storage, validIds);
+  hard = loadHard(storage);
 }
 
 /** Starts the new board if midnight has passed or dev.py has changed the answer. */
@@ -62,8 +66,8 @@ async function checkForNewAnswer() {
 
 // ---------- Modes ----------
 
-function openGame({ answerId, guesses }, actions) {
-  play = { guesses, answer: upgradeById(answerId), ...actions };
+function openGame(game, actions) {
+  play = { game, guesses: game.guesses, answer: upgradeById(game.answerId), ...actions };
 }
 
 const OPEN = {
@@ -122,6 +126,23 @@ function drawGame() {
   if (hasWon()) showWin(false);
 }
 
+// ---------- Hard mode ----------
+
+function switchHardMode() {
+  hard = !hard;
+  saveHard(storage, hard);
+  matches = []; // the list has to be made again, with or without codes
+  closeOptions();
+  drawBoard();
+}
+
+/** A game counts as hard if the player never saw it with all columns before finding the tower. */
+function checkStillHard() {
+  if (hard || !play.game.hard || hasWon()) return;
+  play.game.hard = false;
+  play.save();
+}
+
 // ---------- Board ----------
 
 const WORDS = { hit: "right", partial: "partly right", miss: "wrong" };
@@ -149,11 +170,11 @@ function element(tag, className, content = "") {
   return node;
 }
 
-const isParagon = (upgrade) => upgrade.path === "Paragon";
+const looksLikeParagon = (upgrade) => !hard && upgrade.path === "Paragon"; // it is a path, so hard mode hides it
 
 /** A tower on the card colour of its type, like the game's own tower list. Paragons have their own colour. */
 function portrait(upgrade) {
-  const card = element("span", `portrait ${isParagon(upgrade) ? "paragon" : upgrade.category.toLowerCase()}`);
+  const card = element("span", `portrait ${looksLikeParagon(upgrade) ? "paragon" : upgrade.category.toLowerCase()}`);
   card.innerHTML = towerIcon(upgrade.towerId);
   return card;
 }
@@ -171,7 +192,7 @@ function clueTile(upgrade, clue, column) {
   if (clue.id === "tower") {
     const picture = element("span", "picture");
     picture.innerHTML = towerIcon(upgrade.towerId);
-    tile.append(picture, element("span", isParagon(upgrade) ? "caption paragon" : "caption", upgrade.name));
+    tile.append(picture, element("span", looksLikeParagon(upgrade) ? "caption paragon" : "caption", upgrade.name));
     tile.setAttribute("role", "rowheader"); // the caption names the whole row
     tile.setAttribute("aria-label", `${upgrade.name}. ${tile.getAttribute("aria-label")}`);
   } else if (clue.id === "pops" && upgrade.pops.length) {
@@ -189,15 +210,19 @@ function clueTile(upgrade, clue, column) {
 function guessRow(upgrade, reveal) {
   const row = element("div", reveal ? "row reveal" : "row");
   row.setAttribute("role", "row");
-  row.append(...compare(upgrade, play.answer).map((clue, i) => clueTile(upgrade, clue, COLUMNS[i])));
+  const columns = columnsFor(hard);
+  row.append(...compare(upgrade, play.answer, columns).map((clue, i) => clueTile(upgrade, clue, columns[i])));
   [...row.children].forEach((tile, i) => tile.style.setProperty("--i", i));
   return row;
 }
 
 function drawBoard() {
+  checkStillHard();
+  $("hard-mode").setAttribute("aria-checked", String(hard));
+  $("board").classList.toggle("hard", hard);
   const heads = element("div", "row heads");
   heads.setAttribute("role", "row");
-  for (const { label } of COLUMNS) {
+  for (const { label } of columnsFor(hard)) {
     const head = element("div", "head", label);
     head.setAttribute("role", "columnheader");
     heads.append(head);
@@ -222,14 +247,14 @@ function say(message) {
 }
 
 function showOptions() {
-  matches = search(data.upgrades, $("guess").value, play.guesses);
+  matches = search(data.upgrades, $("guess").value, play.guesses, hard);
   active = 0;
   $("options").replaceChildren(...matches.map((upgrade, i) => {
     const option = element("li", "");
     option.id = `option-${i}`;
     option.setAttribute("role", "option");
     const label = element("span", "");
-    label.append(element("b", "option-name", upgrade.name), element("span", "option-tower", `${upgrade.tower} ${upgrade.code}`));
+    label.append(element("b", "option-name", upgrade.name), element("span", "option-tower", hard ? upgrade.tower : `${upgrade.tower} ${upgrade.code}`));
     option.append(portrait(upgrade), label);
     option.addEventListener("pointerdown", (event) => event.preventDefault()); // keeps the keyboard open
     option.addEventListener("click", () => makeGuess(upgrade));
@@ -259,7 +284,7 @@ function closeOptions() {
 
 function rejectGuess() {
   const typed = $("guess").value.trim();
-  const alreadyUsed = search(data.upgrades, typed, []).length > 0;
+  const alreadyUsed = search(data.upgrades, typed, [], hard).length > 0;
   if (!typed) say("Type a tower name first.");
   else if (alreadyUsed) say("You already guessed that one.");
   else say(`No tower matches "${typed}".`);
@@ -279,6 +304,7 @@ function submitGuess(event) {
 
 function makeGuess(upgrade) {
   if (hasWon() || play.guesses.includes(upgrade.id)) return;
+  if (!play.guesses.length) play.game.hard = hard;
   play.guesses.push(upgrade.id);
   const won = hasWon();
   if (won) play.countWin(play.guesses.length);
@@ -292,14 +318,18 @@ function makeGuess(upgrade) {
   showBoard();
   $("board-scroll").scrollLeft = 0;
 
+  const columns = columnsFor(hard);
   if (won) {
     const game = play;
     say("");
     $("guess-form").hidden = true;
-    setTimeout(() => game === play && showWin(true), calm.matches ? 0 : FLIP_MS * COLUMNS.length + 300);
+    setTimeout(() => game === play && showWin(true), calm.matches ? 0 : FLIP_MS * columns.length + 300);
   } else {
-    const right = compare(upgrade, play.answer).filter((c) => c.result === "hit").length;
-    say(`${upgrade.name}: ${right} of ${COLUMNS.length} clues right.`);
+    const right = compare(upgrade, play.answer, columns).filter((c) => c.result === "hit").length;
+    // In hard mode a few towers share every clue, such as Twin Guns and Barbed Darts.
+    say(right === columns.length
+      ? `${upgrade.name}: all ${right} clues right, but it's another tower!`
+      : `${upgrade.name}: ${right} of ${columns.length} clues right.`);
   }
 }
 
@@ -356,7 +386,8 @@ async function share() {
   const local = ["localhost", "127.0.0.1"].includes(location.hostname);
   const text = shareText({
     number: puzzleNumber(data, key),
-    rows: play.guesses.map((id) => compare(upgradeById(id), play.answer)),
+    rows: play.guesses.map((id) => compare(upgradeById(id), play.answer, columnsFor(play.game.hard))),
+    hard: play.game.hard,
     url: local ? "" : location.origin + location.pathname,
   });
   let copied = true;
@@ -444,6 +475,7 @@ function connectGame() {
   $("share").addEventListener("click", share);
   $("next-round").addEventListener("click", nextRound);
   $("new-round").addEventListener("click", skipRound);
+  $("hard-mode").addEventListener("click", switchHardMode);
   $("play-new").addEventListener("click", () => location.reload());
   $("open-stats").addEventListener("click", openStats);
 

@@ -8,6 +8,9 @@ A guessing game for Bloons TD 6, played like Loldle: find the exact tower, such 
 - **Unlimited:** random towers, as many as you like. The next round starts by itself after a win,
   or when you press **New tower**.
 
+**Hard mode** hides the Path and Upgrades columns and codes such as 0-0-5. Six pairs of towers then share every
+clue, so a guess can be all green and still be wrong; the game says so.
+
 "perma spikes" and "spike factory 0-0-5" both find Perma-Spike. Type "spike factory" to see everything
 it can become, or "dart paragon" for Apex Plasma Master.
 
