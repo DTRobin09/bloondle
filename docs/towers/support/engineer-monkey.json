@@ -1,0 +1,29 @@
+{
+  "name": "Engineer Monkey",
+  "placement": ["Land"],
+  "year": 2019,
+  "upgrades": [
+    [
+      { "name": "Sentry Gun", "cost": 600, "range": 40, "pops": ["Black", "White"] },
+      { "name": "Faster Engineering", "cost": 480, "range": 40, "pops": ["Black", "White"] },
+      { "name": "Sprockets", "cost": 690, "range": 40, "pops": ["Black", "White"] },
+      { "name": "Sentry Expert", "cost": 3000, "range": 40, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Sentry Champion", "cost": 38400, "range": 40, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Larger Service Area", "cost": 300, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Deconstruction", "cost": 420, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Cleansing Foam", "cost": 1080, "range": 60, "pops": ["Black", "White", "Lead"] },
+      { "name": "Overclock", "cost": 16200, "range": 60, "pops": ["Black", "White", "Lead"] },
+      { "name": "Ultraboost", "cost": 86400, "range": 60, "pops": ["Black", "White", "Lead"] }
+    ],
+    [
+      { "name": "Oversize Nails", "cost": 540, "range": 40, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Pin", "cost": 265, "range": 40, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Double Gun", "cost": 540, "range": 40, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Bloon Trap", "cost": 4320, "range": 40, "pops": ["Black", "White", "Frozen"] },
+      { "name": "XXXL Trap", "cost": 54000, "range": 40, "pops": ["Black", "White", "Frozen"] }
+    ]
+  ],
+  "paragon": { "name": "Master Builder", "cost": 720000, "range": 60, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+}

@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bloondle</title>
+  <meta name="description" content="Guess the Bloons TD 6 tower: a new one every day, or as many as you like.">
+  <meta name="theme-color" content="#6f4a28">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Open+Sans:wdth,wght@75..100,600..800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>if (location.protocol === "file:") document.documentElement.classList.add("from-disk");</script>
+</head>
+<body>
+  <div class="scenery" aria-hidden="true">
+    <div id="map-things">
+      <div class="placed" data-tower="tack-shooter" style="left: 148px; top: 262px"></div>
+      <div class="placed" data-tower="monkey-village" style="left: 235px; top: 470px"></div>
+      <div class="placed" data-tower="bomb-shooter" style="left: 360px; top: 520px"></div>
+      <div class="placed" data-tower="spike-factory" style="left: 1268px; top: 232px"></div>
+      <div class="placed" data-tower="banana-farm" style="left: 1310px; top: 515px"></div>
+      <div class="placed" data-tower="monkey-ace" style="left: 1070px; top: 470px"></div>
+    </div>
+  </div>
+
+  <main>
+    <header>
+      <h1><a class="logo" href="#menu" aria-label="Bloondle, back to the menu">
+        <span aria-hidden="true">Bl</span><span class="logo-bloon" data-bloon="Red" aria-hidden="true"></span><span class="logo-bloon" data-bloon="Blue" aria-hidden="true"></span><span aria-hidden="true">ndle</span>
+      </a></h1>
+      <div class="toolbar">
+        <a class="square" href="#menu" data-for="classic unlimited" aria-label="Menu" title="Menu" hidden>
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4L3 19h5v16h9V24h6v11h9V19h5z"/></svg>
+        </a>
+        <button type="button" id="open-stats" class="square" data-for="classic unlimited" aria-label="Your stats" title="Your stats" hidden>
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M5 22h8v13H5zM16 6h8v29h-8zM27 14h8v21h-8z"/></svg>
+        </button>
+        <button type="button" id="open-help" class="square" aria-label="How to play" title="How to play">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M13 14q0-8 7.500-8t7.500 7q0 5-5 7.500T20 27v.5M20 34.500v.1" fill="none" stroke="currentColor" stroke-width="5.500" stroke-linecap="round"/></svg>
+        </button>
+        <span class="streak" data-for="menu classic" title="Days in a row">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M21 2q2 8 8 14t5 13q-2 10-14 10T6 28q-1-8 6-14 0 5 4 6 5-8 5-18z" fill="#ff7a18" stroke="#34110a" stroke-width="2.500" stroke-linejoin="round"/><path d="M21 17q5 6 6 11 0 8-7 8t-7-7q0-4 4-7 1 3 3 3 2-3 1-8z" fill="#ffe04a"/></svg>
+          <b id="streak">0</b><span class="sr-only">day streak</span>
+        </span>
+      </div>
+    </header>
+
+    <p class="panel notice from-disk-only">
+      <b>Almost there!</b> Bloondle can't read its towers when you open this page straight from a folder.
+      Double-click <b>start.cmd</b> in the Bloons folder instead.
+    </p>
+    <p class="panel notice" id="load-failed" role="alert" hidden>The towers didn't load. Check your connection, then reload the page.</p>
+
+    <nav class="menu" id="menu" aria-label="Game modes">
+      <h2>Guess the Bloons TD 6 tower</h2>
+      <a class="mode" href="#classic">
+        <span class="medal">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path class="medal-back" d="M18 20L12 9l12 4 8-6 21-4 21 6 15 15 7 22-4 23-15 18-23 10-24-3-18-13L4 60 5 39z"/><path class="medal-glow" d="M9 62q40 22 82 0l-3 8-14 17-21 9-22-3-17-12z"/><path class="medal-sign" d="M34 38q0-18 17-18t17 16q0 11-11 17-6 4-6 11M51 79v.1"/></svg>
+        </span>
+        <span class="plank">
+          <b>Classic</b>
+          <span>One new tower every day</span>
+          <span class="done" id="classic-done" hidden>Done today</span>
+        </span>
+      </a>
+      <a class="mode" href="#unlimited">
+        <span class="medal">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><path class="medal-back" d="M18 20L12 9l12 4 8-6 21-4 21 6 15 15 7 22-4 23-15 18-23 10-24-3-18-13L4 60 5 39z"/><path class="medal-glow" d="M9 62q40 22 82 0l-3 8-14 17-21 9-22-3-17-12z"/><path class="medal-sign" d="M50 50q-9-14-19-14-13 0-13 14t13 14q10 0 19-14t19-14q13 0 13 14T69 64q-10 0-19-14z"/></svg>
+        </span>
+        <span class="plank">
+          <b>Unlimited</b>
+          <span>Endless random towers</span>
+        </span>
+      </a>
+    </nav>
+
+    <div class="game" id="game" hidden>
+      <nav class="tabs" aria-label="Game mode">
+        <a href="#classic">Classic</a>
+        <a href="#unlimited">Unlimited</a>
+      </nav>
+
+      <section class="panel prompt" id="prompt">
+        <div data-for="classic">
+          <h2>Guess today's tower!</h2>
+          <p><span id="puzzle"></span>. Type any tower to begin.</p>
+        </div>
+        <div data-for="unlimited">
+          <h2>Guess the tower!</h2>
+          <p>A new random tower every round. Type any tower to begin.</p>
+          <button type="button" class="blue-button" id="new-round">
+            <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M32.500 22A13 13 0 1 1 28 10.500" fill="none" stroke="currentColor" stroke-width="5.500" stroke-linecap="round"/><path d="M22 14.500L35.500 17 34 3z"/></svg>
+            New tower
+          </button>
+        </div>
+      </section>
+
+      <section class="panel win" id="win" tabindex="-1" aria-labelledby="win-title" hidden>
+        <div class="win-icon" id="win-icon"></div>
+        <div>
+          <h2 id="win-title">Popped it!</h2>
+          <p class="win-name" id="win-name"></p>
+          <p id="win-tower"></p>
+          <p id="win-count"></p>
+        </div>
+        <div class="win-next" data-for="classic">
+          <div id="countdown">
+            <p>Next tower in</p>
+            <p class="clock" id="clock">--:--:--</p>
+          </div>
+          <button type="button" class="green-button" id="play-new" hidden>Play the new tower</button>
+          <button type="button" class="green-button" id="share">Share result</button>
+        </div>
+        <div class="win-next" data-for="unlimited">
+          <button type="button" class="green-button" id="next-round">Next tower</button>
+        </div>
+      </section>
+
+      <form id="guess-form" class="guess-form" autocomplete="off">
+        <label class="sr-only" for="guess">Tower name</label>
+        <input id="guess" type="text" placeholder="Type a tower name..." maxlength="40" spellcheck="false"
+          autocapitalize="off" role="combobox" aria-expanded="false" aria-controls="options" aria-autocomplete="list">
+        <button type="submit" class="go" aria-label="Guess" title="Guess">
+          <svg viewBox="0 0 60 60" aria-hidden="true"><path d="M8 22h22V9l24 21-24 21V38H8z" fill="#fff" stroke="#1c4a05" stroke-width="4" stroke-linejoin="round"/></svg>
+        </button>
+        <ul id="options" class="options" role="listbox" aria-label="Matching towers" hidden></ul>
+      </form>
+      <p class="status" id="status" role="status"></p>
+
+      <div class="board-scroll" id="board-scroll" tabindex="0" role="region" aria-label="Your guesses" hidden>
+        <div class="board" id="board" role="table" aria-label="Your guesses, newest first"></div>
+      </div>
+      <div class="legend" id="legend" hidden>
+        <b>Can pop:</b>
+        <ul id="legend-list"></ul>
+      </div>
+
+      <div data-for="classic"><p class="yesterday" id="yesterday" hidden>Yesterday's tower was <b id="yesterday-name"></b></p></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>BTD6 version <span id="version">58</span>, with Impoppable prices.</p>
+    <p>A fan-made game. Not connected to or endorsed by Ninja Kiwi.</p>
+  </footer>
+
+  <dialog id="help" aria-labelledby="help-title">
+    <form method="dialog"><button class="close" aria-label="Close">✕</button></form>
+    <h2 id="help-title">How to play</h2>
+    <p>Find the exact tower, such as Perma-Spike or Super Mines. Each guess shows how close you are. Type Spike Factory to see everything it can become.</p>
+    <dl>
+      <dt>Classic</dt><dd>One tower a day, the same for everyone. A new one arrives at midnight.</dd>
+      <dt>Unlimited</dt><dd>A random tower each round. The next one starts by itself after a win. Stuck? Press New tower.</dd>
+    </dl>
+    <ul class="key">
+      <li><span class="swatch hit">✓</span> Right</li>
+      <li><span class="swatch partial">~</span> Partly right: some match, but not all</li>
+      <li><span class="swatch miss">✕</span> Wrong</li>
+      <li><span class="swatch miss">▲</span> The answer is higher</li>
+      <li><span class="swatch miss">▼</span> The answer is lower</li>
+    </ul>
+    <h3>The columns</h3>
+    <dl>
+      <dt>Tower</dt><dd>The base tower, such as Spike Factory. The label under it is what you guessed.</dd>
+      <dt>Type</dt><dd>Primary, Military, Magic or Support.</dd>
+      <dt>Placement</dt><dd>Land, water or both.</dd>
+      <dt>Release year</dt><dd>When the base tower joined BTD6.</dd>
+      <dt>Path</dt><dd>The upgrade path: top, middle or bottom. Paragons are on their own path.</dd>
+      <dt>Upgrades</dt><dd>How many it has on that path, from 1 to 5. Perma-Spike has 5. A paragon comes after that, so it counts as 6.</dd>
+      <dt>Tower cost</dt><dd>Impoppable price of its latest upgrade only, not of everything before it.</dd>
+      <dt>Range</dt><dd>How far it reaches. "Whole map" is the highest.</dd>
+      <dt>Can pop</dt><dd>Special bloons it pops without using abilities.</dd>
+    </dl>
+  </dialog>
+
+  <dialog id="stats" aria-labelledby="stats-title">
+    <form method="dialog"><button class="close" aria-label="Close">✕</button></form>
+    <h2 id="stats-title">Your stats</h2>
+    <div class="numbers" id="numbers"></div>
+    <h3>Guesses needed</h3>
+    <ol class="bars" id="bars"></ol>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

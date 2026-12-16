@@ -1,0 +1,33 @@
+{
+  "gameVersion": "58",
+  "epoch": "2026-12-16",
+  "towers": [
+    "primary/bomb-shooter",
+    "primary/boomerang-monkey",
+    "primary/dart-monkey",
+    "primary/desperado",
+    "primary/glue-gunner",
+    "primary/ice-monkey",
+    "primary/tack-shooter",
+    "military/dartling-gunner",
+    "military/heli-pilot",
+    "military/monkey-ace",
+    "military/monkey-buccaneer",
+    "military/monkey-sub",
+    "military/mortar-monkey",
+    "military/sniper-monkey",
+    "magic/alchemist",
+    "magic/druid",
+    "magic/mermonkey",
+    "magic/ninja-monkey",
+    "magic/skywarden",
+    "magic/super-monkey",
+    "magic/wizard-monkey",
+    "support/banana-farm",
+    "support/beast-handler",
+    "support/bloonscrapper",
+    "support/engineer-monkey",
+    "support/monkey-village",
+    "support/spike-factory"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Wizard Monkey",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Guided Magic", "cost": 210, "range": 40, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Arcane Blast", "cost": 540, "range": 40, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Arcane Mastery", "cost": 1740, "range": 60, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Arcane Spike", "cost": 12000, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Archmage", "cost": 38400, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Fireball", "cost": 360, "range": 40, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Wall of Fire", "cost": 960, "range": 40, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Dragon's Breath", "cost": 3960, "range": 40, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Summon Phoenix", "cost": 7200, "range": 40, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Wizard Lord Phoenix", "cost": 60000, "range": 40, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Intense Magic", "cost": 360, "range": 40, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Monkey Sense", "cost": 360, "range": 50, "pops": ["Black", "White", "Frozen", "Camo"] },
+      { "name": "Shimmer", "cost": 1560, "range": 60, "pops": ["Black", "White", "Frozen", "Camo"] },
+      { "name": "Necromancer: Unpopped Army", "cost": 3600, "range": 60, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Prince of Darkness", "cost": 31800, "range": 80, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+    ]
+  ],
+  "paragon": { "name": "Magus Perfectus", "cost": 960000, "range": 80, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+}

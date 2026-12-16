@@ -1,0 +1,29 @@
+{
+  "name": "Monkey Buccaneer",
+  "placement": ["Water"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Faster Shooting", "cost": 330, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Double Shot", "cost": 390, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Destroyer", "cost": 4140, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Aircraft Carrier", "cost": 9600, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Carrier Flagship", "cost": 31200, "range": 60, "pops": ["Black", "White"] }
+    ],
+    [
+      { "name": "Grape Shot", "cost": 660, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Hot Shot", "cost": 600, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Cannon Ship", "cost": 1080, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Monkey Pirates", "cost": 4680, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Pirate Lord", "cost": 34800, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Long Range", "cost": 240, "range": 71, "pops": ["Black", "White"] },
+      { "name": "Crow's Nest", "cost": 420, "range": 71, "pops": ["Black", "White", "Camo"] },
+      { "name": "Merchantman", "cost": 2880, "range": 71, "pops": ["Black", "White", "Camo"] },
+      { "name": "Favored Trades", "cost": 6600, "range": 71, "pops": ["Black", "White", "Camo"] },
+      { "name": "Trade Empire", "cost": 27600, "range": 71, "pops": ["Black", "White", "Camo"] }
+    ]
+  ],
+  "paragon": { "name": "Navarch of the Seas", "cost": 660000, "range": 60, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+}

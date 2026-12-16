@@ -1,0 +1,29 @@
+{
+  "name": "Tack Shooter",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Faster Shooting", "cost": 180, "range": 23, "pops": ["Black", "White"] },
+      { "name": "Even Faster Shooting", "cost": 265, "range": 23, "pops": ["Black", "White"] },
+      { "name": "Hot Shots", "cost": 720, "range": 23, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Ring of Fire", "cost": 4200, "range": 23, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Inferno Ring", "cost": 54600, "range": 35, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Long Range Tacks", "cost": 120, "range": 27, "pops": ["Black", "White"] },
+      { "name": "Super Range Tacks", "cost": 270, "range": 31, "pops": ["Black", "White"] },
+      { "name": "Blade Shooter", "cost": 660, "range": 46, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Blade Maelstrom", "cost": 3240, "range": 46, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Super Maelstrom", "cost": 18000, "range": 46, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "More Tacks", "cost": 180, "range": 23, "pops": ["Black", "White"] },
+      { "name": "Even More Tacks", "cost": 180, "range": 23, "pops": ["Black", "White"] },
+      { "name": "Tack Sprayer", "cost": 540, "range": 23, "pops": ["Black", "White"] },
+      { "name": "Overdrive", "cost": 3840, "range": 23, "pops": ["Black", "White"] },
+      { "name": "The Tack Zone", "cost": 24000, "range": 30, "pops": ["Black", "White"] }
+    ]
+  ],
+  "paragon": { "name": "Crucible of Steel and Flame", "cost": 240000, "range": 42, "pops": ["Black", "White", "Lead", "Frozen"] }
+}

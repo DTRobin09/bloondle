@@ -1,0 +1,29 @@
+{
+  "name": "Spike Factory",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Bigger Stacks", "cost": 960, "range": 34, "pops": ["Black", "White", "Camo"] },
+      { "name": "White Hot Spikes", "cost": 720, "range": 34, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Spiked Balls", "cost": 2760, "range": 34, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Spiked Mines", "cost": 11400, "range": 34, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Super Mines", "cost": 150000, "range": 34, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+    ],
+    [
+      { "name": "Faster Production", "cost": 720, "range": 34, "pops": ["Black", "White", "Camo"] },
+      { "name": "Even Faster Production", "cost": 960, "range": 34, "pops": ["Black", "White", "Camo"] },
+      { "name": "MOAB SHREDR", "cost": 3000, "range": 34, "pops": ["Black", "White", "Camo"] },
+      { "name": "Spike Storm", "cost": 9600, "range": 34, "pops": ["Black", "White", "Camo"] },
+      { "name": "Carpet of Spikes", "cost": 54000, "range": 50, "pops": ["Black", "White", "Camo"] }
+    ],
+    [
+      { "name": "Long Reach", "cost": 180, "range": 42, "pops": ["Black", "White", "Camo"] },
+      { "name": "Smart Spikes", "cost": 480, "range": 42, "pops": ["Black", "White", "Camo"] },
+      { "name": "Long Life Spikes", "cost": 1560, "range": 42, "pops": ["Black", "White", "Camo"] },
+      { "name": "Deadly Spikes", "cost": 4320, "range": 42, "pops": ["Black", "White", "Camo"] },
+      { "name": "Perma-Spike", "cost": 36000, "range": 42, "pops": ["Black", "White", "Camo"] }
+    ]
+  ],
+  "paragon": { "name": "Mega Massive Munitions Factory", "cost": 900000, "range": 42, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+}

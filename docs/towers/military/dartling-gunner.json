@@ -1,0 +1,28 @@
+{
+  "name": "Dartling Gunner",
+  "placement": ["Land"],
+  "year": 2020,
+  "upgrades": [
+    [
+      { "name": "Focused Firing", "cost": 360, "range": null, "pops": ["Black", "White"] },
+      { "name": "Laser Shock", "cost": 1080, "range": null, "pops": ["Black", "White"] },
+      { "name": "Laser Cannon", "cost": 3600, "range": null, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Plasma Accelerator", "cost": 14100, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Ray of Doom", "cost": 90000, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Advanced Targeting", "cost": 300, "range": null, "pops": ["Black", "White", "Camo"] },
+      { "name": "Faster Barrel Spin", "cost": 1140, "range": null, "pops": ["Black", "White", "Camo"] },
+      { "name": "Hydra Rocket Pods", "cost": 5400, "range": null, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Rocket Storm", "cost": 6000, "range": null, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "M.A.D", "cost": 66000, "range": null, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+    ],
+    [
+      { "name": "Faster Swivel", "cost": 180, "range": null, "pops": ["Black", "White"] },
+      { "name": "Powerful Darts", "cost": 1440, "range": null, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Buckshot", "cost": 3600, "range": null, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Bloon Area Denial System", "cost": 14400, "range": null, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Bloon Exclusion Zone", "cost": 69600, "range": null, "pops": ["Black", "White", "Frozen"] }
+    ]
+  ]
+}

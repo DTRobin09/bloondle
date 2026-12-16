@@ -1,0 +1,28 @@
+{
+  "name": "Desperado",
+  "placement": ["Land"],
+  "year": 2025,
+  "upgrades": [
+    [
+      { "name": "Quickdraw", "cost": 240, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Standoff", "cost": 240, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Big Iron", "cost": 1440, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Twin Sixes", "cost": 6960, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "The Blazing Sun", "cost": 19800, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Eagle Eye", "cost": 180, "range": 60, "pops": ["Black", "White", "Camo"] },
+      { "name": "Bullseye", "cost": 420, "range": 60, "pops": ["Black", "White", "Camo"] },
+      { "name": "Deadeye", "cost": 3600, "range": 80, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Bounty Hunter", "cost": 7200, "range": 80, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Golden Justice", "cost": 50400, "range": 80, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+    ],
+    [
+      { "name": "Wanderer", "cost": 265, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Nomad", "cost": 335, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Enforcer", "cost": 2520, "range": 60, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Avenger", "cost": 11400, "range": 60, "pops": ["Black", "White", "Frozen"] },
+      { "name": "The Desert Phantom", "cost": 37200, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ]
+  ]
+}

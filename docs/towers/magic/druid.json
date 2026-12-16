@@ -1,0 +1,29 @@
+{
+  "name": "Druid",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Hard Thorns", "cost": 420, "range": 35, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Heart of Thunder", "cost": 1020, "range": 35, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Druid of the Storm", "cost": 2040, "range": 35, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Ball Lightning", "cost": 5400, "range": 35, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Monarch of Storms", "cost": 72000, "range": 35, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+    ],
+    [
+      { "name": "Thorn Swarm", "cost": 300, "range": 35, "pops": ["Black", "White"] },
+      { "name": "Heart of Oak", "cost": 420, "range": 35, "pops": ["Black", "White"] },
+      { "name": "Druid of the Jungle", "cost": 1260, "range": 35, "pops": ["Black", "White"] },
+      { "name": "Jungle's Bounty", "cost": 5880, "range": 45, "pops": ["Black", "White"] },
+      { "name": "Spirit of the Forest", "cost": 42000, "range": 45, "pops": ["Black", "White", "Camo"] }
+    ],
+    [
+      { "name": "Druidic Reach", "cost": 120, "range": 45, "pops": ["Black", "White"] },
+      { "name": "Heart of Vengeance", "cost": 360, "range": 45, "pops": ["Black", "White"] },
+      { "name": "Druid of Wrath", "cost": 720, "range": 45, "pops": ["Black", "White"] },
+      { "name": "Poplust", "cost": 2820, "range": 45, "pops": ["Black", "White"] },
+      { "name": "Avatar of Wrath", "cost": 54000, "range": 50, "pops": ["Black", "White"] }
+    ]
+  ],
+  "paragon": { "name": "Root of all Nature", "cost": 570000, "range": 50, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+}

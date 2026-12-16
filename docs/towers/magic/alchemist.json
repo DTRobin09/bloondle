@@ -1,0 +1,28 @@
+{
+  "name": "Alchemist",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Larger Potions", "cost": 300, "range": 45, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Acidic Mixture Dip", "cost": 420, "range": 45, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Berserker Brew", "cost": 1680, "range": 45, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Stronger Stimulant", "cost": 3420, "range": 45, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Permanent Brew", "cost": 57600, "range": 45, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Stronger Acid", "cost": 300, "range": 45, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Perishing Potions", "cost": 570, "range": 45, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Unstable Concoction", "cost": 3360, "range": 45, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Transforming Tonic", "cost": 5040, "range": 45, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Total Transformation", "cost": 54000, "range": 45, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Faster Throwing", "cost": 780, "range": 45, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Acid Pool", "cost": 540, "range": 45, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Lead to Gold", "cost": 1200, "range": 45, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Rubber to Gold", "cost": 3300, "range": 45, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Bloon Master Alchemist", "cost": 48000, "range": 45, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ]
+  ]
+}

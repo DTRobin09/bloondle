@@ -1,0 +1,29 @@
+{
+  "name": "Monkey Ace",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Rapid Fire", "cost": 540, "range": null, "pops": ["Black", "White"] },
+      { "name": "Lots More Darts", "cost": 660, "range": null, "pops": ["Black", "White"] },
+      { "name": "Fighter Plane", "cost": 1200, "range": null, "pops": ["Black", "White"] },
+      { "name": "Operation: Dart Storm", "cost": 3960, "range": null, "pops": ["Black", "White"] },
+      { "name": "Sky Shredder", "cost": 51000, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Exploding Pineapple", "cost": 240, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Spy Plane", "cost": 420, "range": null, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Bomber Ace", "cost": 1080, "range": null, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Ground Zero", "cost": 19200, "range": null, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Tsar Bomba", "cost": 31200, "range": null, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+    ],
+    [
+      { "name": "Sharper Darts", "cost": 600, "range": null, "pops": ["Black", "White"] },
+      { "name": "Centered Path", "cost": 660, "range": null, "pops": ["Black", "White"] },
+      { "name": "Neva-Miss Targeting", "cost": 3060, "range": null, "pops": ["Black", "White"] },
+      { "name": "Spectre", "cost": 28080, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Flying Fortress", "cost": 108000, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ]
+  ],
+  "paragon": { "name": "Goliath Doomship", "cost": 1080000, "range": null, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+}

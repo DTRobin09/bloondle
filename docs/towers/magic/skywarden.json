@@ -1,0 +1,28 @@
+{
+  "name": "Skywarden",
+  "placement": ["Land"],
+  "year": 2026,
+  "upgrades": [
+    [
+      { "name": "Aerial Attunement", "cost": 170, "range": 58, "pops": ["Black", "White"] },
+      { "name": "Zephyr Sense", "cost": 210, "range": 58, "pops": ["Black", "White", "Camo"] },
+      { "name": "Wind Weaver", "cost": 1440, "range": 58, "pops": ["Black", "White", "Camo"] },
+      { "name": "Galesage", "cost": 3600, "range": 58, "pops": ["Black", "White", "Camo"] },
+      { "name": "Farwind Seer", "cost": 22800, "range": 58, "pops": ["Black", "White", "Camo"] }
+    ],
+    [
+      { "name": "Storm's Pulse", "cost": 210, "range": 48, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Thundering Arc", "cost": 330, "range": 48, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Galvanic Conduit", "cost": 3000, "range": 48, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Thunder's Decree", "cost": 4200, "range": 48, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Stormwrath Archon", "cost": 38400, "range": 48, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Shatterpoint", "cost": 180, "range": 48, "pops": ["Black", "White"] },
+      { "name": "Icebore", "cost": 300, "range": 48, "pops": ["Black", "White"] },
+      { "name": "Coldchain", "cost": 1800, "range": 48, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Frozen Verdict", "cost": 4680, "range": 48, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Winter's Mercy", "cost": 24000, "range": 48, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ]
+  ]
+}

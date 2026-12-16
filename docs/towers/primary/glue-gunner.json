@@ -1,0 +1,28 @@
+{
+  "name": "Glue Gunner",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Glue Soak", "cost": 240, "range": 46, "pops": [] },
+      { "name": "Corrosive Glue", "cost": 360, "range": 46, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Bloon Dissolver", "cost": 2400, "range": 46, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Bloon Liquefier", "cost": 6000, "range": 46, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "The Bloon Solver", "cost": 27000, "range": 46, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Bigger Globs", "cost": 120, "range": 46, "pops": [] },
+      { "name": "Glue Splatter", "cost": 780, "range": 46, "pops": [] },
+      { "name": "Glue Hose", "cost": 2340, "range": 58, "pops": [] },
+      { "name": "Glue Strike", "cost": 7200, "range": 58, "pops": [] },
+      { "name": "Glue Storm", "cost": 19200, "range": 58, "pops": [] }
+    ],
+    [
+      { "name": "Stickier Glue", "cost": 335, "range": 46, "pops": [] },
+      { "name": "Stronger Glue", "cost": 480, "range": 46, "pops": [] },
+      { "name": "MOAB Glue", "cost": 4320, "range": 46, "pops": [] },
+      { "name": "Relentless Glue", "cost": 4800, "range": 46, "pops": [] },
+      { "name": "Super Glue", "cost": 28800, "range": 46, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ]
+  ]
+}

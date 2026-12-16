@@ -1,0 +1,29 @@
+{
+  "name": "Ice Monkey",
+  "placement": ["Land", "Water"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Permafrost", "cost": 180, "range": 20, "pops": ["Black"] },
+      { "name": "Cold Snap", "cost": 420, "range": 20, "pops": ["Black", "Lead", "Camo"] },
+      { "name": "Ice Shards", "cost": 1800, "range": 25, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Embrittlement", "cost": 2760, "range": 25, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Super Brittle", "cost": 33600, "range": 25, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+    ],
+    [
+      { "name": "Enhanced Freeze", "cost": 240, "range": 20, "pops": ["Black"] },
+      { "name": "Deep Freeze", "cost": 360, "range": 20, "pops": ["Black"] },
+      { "name": "Arctic Wind", "cost": 3300, "range": 20, "pops": ["Black"] },
+      { "name": "Snowstorm", "cost": 5700, "range": 30, "pops": ["Black"] },
+      { "name": "Absolute Zero", "cost": 25200, "range": 40, "pops": ["Black"] }
+    ],
+    [
+      { "name": "Larger Radius", "cost": 180, "range": 27, "pops": ["Black"] },
+      { "name": "Re-Freeze", "cost": 240, "range": 27, "pops": ["Black", "Frozen"] },
+      { "name": "Cryo Cannon", "cost": 2280, "range": 46, "pops": ["Black", "Frozen"] },
+      { "name": "Icicles", "cost": 3300, "range": 46, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Icicle Impale", "cost": 36000, "range": 46, "pops": ["Black", "White", "Frozen"] }
+    ]
+  ],
+  "paragon": { "name": "Herald of Everfrost", "cost": 360000, "range": 46, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+}

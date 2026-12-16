@@ -1,0 +1,28 @@
+{
+  "name": "Banana Farm",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Increased Production", "cost": 600, "range": 40, "pops": [] },
+      { "name": "Greater Production", "cost": 720, "range": 40, "pops": [] },
+      { "name": "Banana Plantation", "cost": 3600, "range": 40, "pops": [] },
+      { "name": "Banana Research Facility", "cost": 22800, "range": 40, "pops": [] },
+      { "name": "Banana Central", "cost": 138000, "range": 40, "pops": [] }
+    ],
+    [
+      { "name": "Long Life Bananas", "cost": 360, "range": 40, "pops": [] },
+      { "name": "Valuable Bananas", "cost": 960, "range": 40, "pops": [] },
+      { "name": "Monkey Bank", "cost": 4380, "range": 40, "pops": [] },
+      { "name": "IMF Loan", "cost": 8640, "range": 40, "pops": [] },
+      { "name": "Monkey-Nomics", "cost": 120000, "range": 40, "pops": [] }
+    ],
+    [
+      { "name": "EZ Collect", "cost": 300, "range": 40, "pops": [] },
+      { "name": "Banana Salvage", "cost": 480, "range": 40, "pops": [] },
+      { "name": "Marketplace", "cost": 3240, "range": 40, "pops": [] },
+      { "name": "Central Market", "cost": 18000, "range": 40, "pops": [] },
+      { "name": "Monkey Wall Street", "cost": 84000, "range": 75, "pops": [] }
+    ]
+  ]
+}

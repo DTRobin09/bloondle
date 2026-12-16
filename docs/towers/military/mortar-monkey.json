@@ -1,0 +1,28 @@
+{
+  "name": "Mortar Monkey",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Bigger Blast", "cost": 360, "range": null, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "Bloon Buster", "cost": 600, "range": null, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "Shell Shock", "cost": 990, "range": null, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "The Big One", "cost": 8400, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "The Biggest One", "cost": 43200, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Faster Reload", "cost": 480, "range": null, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "Rapid Reload", "cost": 600, "range": null, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "Heavy Shells", "cost": 1080, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Artillery Battery", "cost": 7800, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Pop and Awe", "cost": 45600, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Increased Accuracy", "cost": 240, "range": null, "pops": ["White", "Lead", "Frozen", "Camo"] },
+      { "name": "Burny Stuff", "cost": 480, "range": null, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Signal Flare", "cost": 1320, "range": null, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Shattering Shells", "cost": 11400, "range": null, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Blooncineration", "cost": 48000, "range": null, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+    ]
+  ]
+}

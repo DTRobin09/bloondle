@@ -1,0 +1,29 @@
+{
+  "name": "Sniper Monkey",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Full Metal Jacket", "cost": 420, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Large Caliber", "cost": 1560, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Deadly Precision", "cost": 2640, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Maim MOAB", "cost": 7560, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Cripple MOAB", "cost": 38400, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Night Vision Goggles", "cost": 300, "range": null, "pops": ["Black", "White", "Camo"] },
+      { "name": "Shrapnel Shot", "cost": 540, "range": null, "pops": ["Black", "White", "Camo"] },
+      { "name": "Bouncing Bullet", "cost": 2520, "range": null, "pops": ["Black", "White", "Camo"] },
+      { "name": "Supply Drop", "cost": 9120, "range": null, "pops": ["Black", "White", "Camo"] },
+      { "name": "Elite Sniper", "cost": 14400, "range": null, "pops": ["Black", "White", "Camo"] }
+    ],
+    [
+      { "name": "Fast Firing", "cost": 540, "range": null, "pops": ["Black", "White"] },
+      { "name": "Even Faster Firing", "cost": 540, "range": null, "pops": ["Black", "White"] },
+      { "name": "Semi-Automatic", "cost": 3240, "range": null, "pops": ["Black", "White"] },
+      { "name": "Full Auto Rifle", "cost": 4920, "range": null, "pops": ["Black", "White"] },
+      { "name": "Elite Defender", "cost": 17880, "range": null, "pops": ["Black", "White"] }
+    ]
+  ],
+  "paragon": { "name": "S.P.I.D.E.R. Monkey", "cost": 960000, "range": null, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+}

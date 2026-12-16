@@ -1,0 +1,28 @@
+{
+  "name": "Monkey Village",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Bigger Radius", "cost": 480, "range": 48, "pops": [] },
+      { "name": "Jungle Drums", "cost": 1800, "range": 48, "pops": [] },
+      { "name": "Primary Training", "cost": 960, "range": 48, "pops": [] },
+      { "name": "Primary Mentoring", "cost": 3000, "range": 55, "pops": [] },
+      { "name": "Primary Expertise", "cost": 30000, "range": 55, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+    ],
+    [
+      { "name": "Grow Blocker", "cost": 300, "range": 40, "pops": [] },
+      { "name": "Radar Scanner", "cost": 2400, "range": 40, "pops": [] },
+      { "name": "Monkey Intelligence Bureau", "cost": 9000, "range": 40, "pops": [] },
+      { "name": "Call to Arms", "cost": 24000, "range": 40, "pops": [] },
+      { "name": "Homeland Defense", "cost": 48000, "range": 40, "pops": [] }
+    ],
+    [
+      { "name": "Monkey Business", "cost": 600, "range": 40, "pops": [] },
+      { "name": "Monkey Commerce", "cost": 600, "range": 40, "pops": [] },
+      { "name": "Monkey Town", "cost": 12000, "range": 40, "pops": [] },
+      { "name": "Monkey City", "cost": 3600, "range": 50, "pops": [] },
+      { "name": "Monkeyopolis", "cost": 6000, "range": 50, "pops": [] }
+    ]
+  ]
+}

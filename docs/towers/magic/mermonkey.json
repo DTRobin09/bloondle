@@ -1,0 +1,28 @@
+{
+  "name": "Mermonkey",
+  "placement": ["Land", "Water"],
+  "year": 2024,
+  "upgrades": [
+    [
+      { "name": "Trident Efficiency", "cost": 180, "range": 28, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Trident Swiftness", "cost": 300, "range": 28, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Abyss Dweller", "cost": 2160, "range": 28, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Abyssal Warrior", "cost": 5040, "range": 28, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Lord of the Abyss", "cost": 27600, "range": 32, "pops": ["Black", "White", "Frozen"] }
+    ],
+    [
+      { "name": "Sharper Prongs", "cost": 240, "range": 28, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Tidal Chill", "cost": 270, "range": 28, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Riptide Champion", "cost": 2400, "range": 32, "pops": ["Black", "Lead", "Frozen"] },
+      { "name": "Arctic Knight", "cost": 9600, "range": 32, "pops": ["Black", "Lead", "Frozen"] },
+      { "name": "Popseidon", "cost": 62400, "range": 40, "pops": ["Black", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Echosense Precision", "cost": 240, "range": 28, "pops": ["Black", "White", "Frozen", "Camo"] },
+      { "name": "Echosense Network", "cost": 335, "range": 28, "pops": ["Black", "White", "Frozen", "Camo"] },
+      { "name": "Alluring Melody", "cost": 2400, "range": 28, "pops": ["Black", "White", "Frozen", "Camo"] },
+      { "name": "Symphonic Resonance", "cost": 9120, "range": 32, "pops": ["Black", "White", "Frozen", "Camo"] },
+      { "name": "The Final Harmonic", "cost": 30000, "range": 38, "pops": ["Black", "White", "Frozen", "Camo"] }
+    ]
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Ninja Monkey",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Ninja Discipline", "cost": 420, "range": 40, "pops": ["Black", "White", "Camo"] },
+      { "name": "Sharp Shurikens", "cost": 420, "range": 40, "pops": ["Black", "White", "Camo"] },
+      { "name": "Double Shot", "cost": 1080, "range": 40, "pops": ["Black", "White", "Camo"] },
+      { "name": "Bloonjitsu", "cost": 3300, "range": 40, "pops": ["Black", "White", "Camo"] },
+      { "name": "Grandmaster Ninja", "cost": 42000, "range": 50, "pops": ["Black", "White", "Camo"] }
+    ],
+    [
+      { "name": "Distraction", "cost": 300, "range": 40, "pops": ["Black", "White", "Camo"] },
+      { "name": "Counter-Espionage", "cost": 480, "range": 40, "pops": ["Black", "White", "Camo"] },
+      { "name": "Shinobi Tactics", "cost": 1440, "range": 40, "pops": ["Black", "White", "Camo"] },
+      { "name": "Bloon Sabotage", "cost": 6240, "range": 40, "pops": ["Black", "White", "Camo"] },
+      { "name": "Grand Saboteur", "cost": 26400, "range": 40, "pops": ["Black", "White", "Camo"] }
+    ],
+    [
+      { "name": "Seeking Shuriken", "cost": 360, "range": 47, "pops": ["Black", "White", "Camo"] },
+      { "name": "Caltrops", "cost": 540, "range": 47, "pops": ["Black", "White", "Camo"] },
+      { "name": "Flash Bomb", "cost": 2700, "range": 47, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Sticky Bomb", "cost": 6000, "range": 47, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Master Bomber", "cost": 48000, "range": 47, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+    ]
+  ],
+  "paragon": { "name": "Ascended Shadow", "cost": 600000, "range": 70, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+}

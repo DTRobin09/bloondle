@@ -1,0 +1,28 @@
+{
+  "name": "Heli Pilot",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Quad Darts", "cost": 960, "range": null, "pops": ["Black", "White"] },
+      { "name": "Pursuit", "cost": 600, "range": null, "pops": ["Black", "White"] },
+      { "name": "Razor Rotors", "cost": 1740, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Apache Dartship", "cost": 24000, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Apache Prime", "cost": 54000, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Bigger Jets", "cost": 360, "range": null, "pops": ["Black", "White"] },
+      { "name": "IFR", "cost": 720, "range": null, "pops": ["Black", "White", "Camo"] },
+      { "name": "Downdraft", "cost": 4200, "range": null, "pops": ["Black", "White", "Camo"] },
+      { "name": "Support Chinook", "cost": 11400, "range": null, "pops": ["Black", "White", "Camo"] },
+      { "name": "Special Poperations", "cost": 36000, "range": null, "pops": ["Black", "White", "Camo"] }
+    ],
+    [
+      { "name": "Faster Darts", "cost": 300, "range": null, "pops": ["Black", "White"] },
+      { "name": "Faster Firing", "cost": 420, "range": null, "pops": ["Black", "White"] },
+      { "name": "MOAB Shove", "cost": 4080, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Comanche Defense", "cost": 10200, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Comanche Commander", "cost": 42000, "range": null, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ]
+  ]
+}

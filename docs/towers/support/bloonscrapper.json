@@ -1,0 +1,28 @@
+{
+  "name": "Bloonscrapper",
+  "placement": ["Land"],
+  "year": 2026,
+  "upgrades": [
+    [
+      { "name": "Suckier", "cost": 420, "range": 36, "pops": ["Black", "White"] },
+      { "name": "Heavy Duty Suction", "cost": 540, "range": 36, "pops": ["Black", "White"] },
+      { "name": "Xenofitted Bloonchipper", "cost": 3000, "range": 36, "pops": ["Black", "White"] },
+      { "name": "Super Warp Funnel", "cost": 11400, "range": 36, "pops": ["Black", "White"] },
+      { "name": "Omni-Scrapper", "cost": 51850, "range": 36, "pops": ["Black", "White"] }
+    ],
+    [
+      { "name": "Wider Maw", "cost": 240, "range": 36, "pops": ["Black", "White"] },
+      { "name": "Metal Muncher", "cost": 600, "range": 36, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Scrap Chomper", "cost": 1440, "range": 36, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Scrap Belcher", "cost": 8640, "range": 36, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Molten Maw", "cost": 60000, "range": 36, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+    ],
+    [
+      { "name": "Long Range Suck", "cost": 180, "range": 45, "pops": ["Black", "White"] },
+      { "name": "Larger Capacity", "cost": 780, "range": 45, "pops": ["Black", "White"] },
+      { "name": "All-Terrain Vac", "cost": 1320, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Red-Activated Grind Engine", "cost": 3600, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Roving Instrument Of Termination", "cost": 57600, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ]
+  ]
+}

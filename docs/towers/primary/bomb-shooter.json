@@ -1,0 +1,29 @@
+{
+  "name": "Bomb Shooter",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Bigger Bombs", "cost": 300, "range": 40, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "Heavy Bombs", "cost": 780, "range": 40, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "Really Big Bombs", "cost": 1320, "range": 40, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "Bloon Impact", "cost": 3360, "range": 43, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "Bloon Crush", "cost": 66000, "range": 43, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Faster Reload", "cost": 300, "range": 40, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "Missile Launcher", "cost": 480, "range": 44, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "MOAB Mauler", "cost": 1200, "range": 49, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "MOAB Assassin", "cost": 4140, "range": 54, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "MOAB Eliminator", "cost": 31200, "range": 54, "pops": ["White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Extra Range", "cost": 240, "range": 52, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "Frag Bombs", "cost": 360, "range": 54, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Cluster Bombs", "cost": 840, "range": 54, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "Recursive Cluster", "cost": 3000, "range": 54, "pops": ["White", "Lead", "Frozen"] },
+      { "name": "Bomb Blitz", "cost": 36000, "range": 54, "pops": ["White", "Lead", "Frozen"] }
+    ]
+  ],
+  "paragon": { "name": "Ballistic Obliteration Missile Bunker", "cost": 780000, "range": 68, "pops": ["Black", "White", "Lead", "Frozen"] }
+}

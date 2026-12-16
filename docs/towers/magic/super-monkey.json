@@ -1,0 +1,28 @@
+{
+  "name": "Super Monkey",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Laser Blasts", "cost": 2400, "range": 50, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Plasma Blasts", "cost": 3000, "range": 50, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Sun Avatar", "cost": 24000, "range": 50, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Sun Temple", "cost": 120000, "range": 65, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "True Sun God", "cost": 600000, "range": 65, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Super Range", "cost": 1800, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Epic Range", "cost": 2280, "range": 72, "pops": ["Black", "White"] },
+      { "name": "Robo Monkey", "cost": 9000, "range": 72, "pops": ["Black", "White"] },
+      { "name": "Tech Terror", "cost": 30000, "range": 72, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "The Anti-Bloon", "cost": 84000, "range": 82, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Knockback", "cost": 3600, "range": 50, "pops": ["Black", "White"] },
+      { "name": "Ultravision", "cost": 1440, "range": 53, "pops": ["Black", "White", "Camo"] },
+      { "name": "Dark Knight", "cost": 6720, "range": 53, "pops": ["Black", "White", "Camo"] },
+      { "name": "Dark Champion", "cost": 66665, "range": 57, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] },
+      { "name": "Legend of the Night", "cost": 198780, "range": 57, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+    ]
+  ]
+}

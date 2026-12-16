@@ -1,0 +1,29 @@
+{
+  "name": "Boomerang Monkey",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Improved Rangs", "cost": 240, "range": 43, "pops": ["Black", "White"] },
+      { "name": "Glaives", "cost": 335, "range": 43, "pops": ["Black", "White"] },
+      { "name": "Glaive Ricochet", "cost": 720, "range": 43, "pops": ["Black", "White"] },
+      { "name": "M.O.A.R Glaives", "cost": 2400, "range": 43, "pops": ["Black", "White"] },
+      { "name": "Glaive Lord", "cost": 39000, "range": 43, "pops": ["Black", "White", "Camo"] }
+    ],
+    [
+      { "name": "Faster Throwing", "cost": 210, "range": 43, "pops": ["Black", "White"] },
+      { "name": "Faster Rangs", "cost": 300, "range": 43, "pops": ["Black", "White"] },
+      { "name": "Bionic Boomerang", "cost": 1500, "range": 43, "pops": ["Black", "White"] },
+      { "name": "Turbo Charge", "cost": 5040, "range": 43, "pops": ["Black", "White"] },
+      { "name": "Perma Charge", "cost": 42000, "range": 43, "pops": ["Black", "White"] }
+    ],
+    [
+      { "name": "Long Range Rangs", "cost": 120, "range": 57, "pops": ["Black", "White"] },
+      { "name": "Red Hot Rangs", "cost": 360, "range": 57, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Kylie Boomerang", "cost": 1560, "range": 57, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "MOAB Press", "cost": 3240, "range": 57, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "MOAB Domination", "cost": 60000, "range": 57, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ]
+  ],
+  "paragon": { "name": "Glaive Dominus", "cost": 450000, "range": 60, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Beast Handler",
+  "placement": ["Land"],
+  "year": 2023,
+  "upgrades": [
+    [
+      { "name": "Piranha", "cost": 190, "range": 60, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Barracuda", "cost": 970, "range": 60, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Great White", "cost": 2410, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Orca", "cost": 15000, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Megalodon", "cost": 54000, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Microraptor", "cost": 210, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Adasaurus", "cost": 995, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Velociraptor", "cost": 2480, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Tyrannosaurus Rex", "cost": 11400, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Giganotosaurus", "cost": 72000, "range": 60, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Gyrfalcon", "cost": 230, "range": 60, "pops": ["Black", "White"] },
+      { "name": "Horned Owl", "cost": 1030, "range": 60, "pops": ["Black", "White", "Camo"] },
+      { "name": "Golden Eagle", "cost": 2545, "range": 60, "pops": ["Black", "White", "Camo"] },
+      { "name": "Giant Condor", "cost": 10800, "range": 60, "pops": ["Black", "White", "Camo"] },
+      { "name": "Pouākai", "cost": 36000, "range": 60, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+    ]
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "name": "Dart Monkey",
+  "placement": ["Land"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Sharp Shots", "cost": 170, "range": 32, "pops": ["Black", "White"] },
+      { "name": "Razor Sharp Shots", "cost": 240, "range": 32, "pops": ["Black", "White"] },
+      { "name": "Spike-o-pult", "cost": 385, "range": 37, "pops": ["Black", "White", "Frozen"] },
+      { "name": "Juggernaut", "cost": 2160, "range": 37, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Ultra-Juggernaut", "cost": 18000, "range": 37, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Quick Shots", "cost": 120, "range": 32, "pops": ["Black", "White"] },
+      { "name": "Very Quick Shots", "cost": 230, "range": 32, "pops": ["Black", "White"] },
+      { "name": "Triple Shot", "cost": 540, "range": 32, "pops": ["Black", "White"] },
+      { "name": "Super Monkey Fan Club", "cost": 8640, "range": 32, "pops": ["Black", "White"] },
+      { "name": "Plasma Monkey Fan Club", "cost": 54000, "range": 32, "pops": ["Black", "White"] }
+    ],
+    [
+      { "name": "Long Range Darts", "cost": 110, "range": 40, "pops": ["Black", "White"] },
+      { "name": "Enhanced Eyesight", "cost": 240, "range": 48, "pops": ["Black", "White", "Camo"] },
+      { "name": "Crossbow", "cost": 690, "range": 60, "pops": ["Black", "White", "Camo"] },
+      { "name": "Sharp Shooter", "cost": 2460, "range": 60, "pops": ["Black", "White", "Camo"] },
+      { "name": "Crossbow Master", "cost": 25800, "range": 80, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+    ]
+  ],
+  "paragon": { "name": "Apex Plasma Master", "cost": 180000, "range": 85, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+}

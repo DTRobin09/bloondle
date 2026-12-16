@@ -1,0 +1,29 @@
+{
+  "name": "Monkey Sub",
+  "placement": ["Water"],
+  "year": 2018,
+  "upgrades": [
+    [
+      { "name": "Longer Range", "cost": 155, "range": 52, "pops": ["Black", "White"] },
+      { "name": "Advanced Intel", "cost": 600, "range": 52, "pops": ["Black", "White"] },
+      { "name": "Submerge and Support", "cost": 840, "range": 52, "pops": ["Black", "White"] },
+      { "name": "Bloontonium Reactor", "cost": 2880, "range": 52, "pops": ["Black", "White", "Frozen", "Camo"] },
+      { "name": "Energizer", "cost": 33600, "range": 52, "pops": ["Black", "White", "Frozen", "Camo"] }
+    ],
+    [
+      { "name": "Barbed Darts", "cost": 540, "range": 42, "pops": ["Black", "White"] },
+      { "name": "Heat-tipped Darts", "cost": 360, "range": 42, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Ballistic Missile", "cost": 1620, "range": 50, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "First Strike Capability", "cost": 15600, "range": 50, "pops": ["Black", "White", "Lead", "Frozen"] },
+      { "name": "Pre-emptive Strike", "cost": 34800, "range": 50, "pops": ["Black", "White", "Lead", "Frozen"] }
+    ],
+    [
+      { "name": "Twin Guns", "cost": 540, "range": 42, "pops": ["Black", "White"] },
+      { "name": "Airburst Darts", "cost": 1200, "range": 42, "pops": ["Black", "White"] },
+      { "name": "Triple Guns", "cost": 1320, "range": 42, "pops": ["Black", "White"] },
+      { "name": "Armor Piercing Darts", "cost": 3000, "range": 42, "pops": ["Black", "White"] },
+      { "name": "Sub Commander", "cost": 30000, "range": 42, "pops": ["Black", "White"] }
+    ]
+  ],
+  "paragon": { "name": "Nautic Siege Core", "cost": 480000, "range": 52, "pops": ["Black", "White", "Lead", "Frozen", "Camo"] }
+}
